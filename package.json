@@ -7,7 +7,10 @@
       "cookie@<0.7.0": "0.7.2",
       "@grpc/grpc-js": "1.14.6",
       "uuid": "11.1.1",
-      "fast-xml-parser": "^5.12.1"
+      "fast-xml-parser": "^5.12.1",
+      "websocket-driver": "^0.8.3",
+      "cross-spawn@7": "^7.1.1",
+      "ws@8": "^8.23.0"
     },
     "onlyBuiltDependencies": [
       "@firebase/util",
